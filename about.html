@@ -1,0 +1,1677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | The Illusion of Luxury</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-hero {
+            background: #171717;
+            color: #F4F0E7;
+            text-align: center;
+            padding: 130px 30px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(45px, 7vw, 95px);
+            font-weight: normal;
+            line-height: 1.15;
+            margin-bottom: 30px;
+        }
+
+        .about-hero .subtitle {
+            color: #B4A48B;
+        }
+
+        .about-hero-description {
+            max-width: 700px;
+            margin: auto;
+            font-size: 20px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .decorative-line {
+            width: 80px;
+            height: 1px;
+            background: #B4A48B;
+            margin: 35px auto;
+        }
+
+        .about-navigation {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px 5%;
+            border-bottom: 1px solid #B4A48B;
+        }
+
+        .about-navigation a {
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: #651F30;
+        }
+
+        .about-navigation a:hover {
+            text-decoration: underline;
+        }
+
+        .content-section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 6%;
+            border-bottom: 1px solid #B4A48B;
+        }
+
+        .content-section h2 {
+            font-size: clamp(32px, 4vw, 50px);
+            font-weight: normal;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+
+        .content-section p:not(.chapter) {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #514B45;
+            margin-bottom: 22px;
+        }
+
+        .artist-signature {
+            font-style: italic;
+            color: #651F30 !important;
+            margin-top: 30px;
+        }
+
+        .research-question {
+            background: #651F30;
+            color: #F4F0E7;
+            text-align: center;
+            padding: 100px 30px;
+        }
+
+        .research-question h2 {
+            font-size: clamp(30px, 4.5vw, 58px);
+            font-weight: normal;
+            line-height: 1.4;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .research-question .question-description {
+            max-width: 750px;
+            margin: 30px auto 0;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #E5D8CC;
+        }
+
+        .theory-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .theory-card {
+            border: 1px solid #B4A48B;
+            padding: 35px;
+            background: #EAE4D9;
+        }
+
+        .theory-card h3 {
+            font-size: 28px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .theory-card p:not(.chapter) {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .theory-card a,
+        .citation {
+            color: #651F30;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .method-step {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 25px;
+            padding: 35px 0;
+            border-bottom: 1px solid #B4A48B;
+        }
+
+        .method-step:last-child {
+            border-bottom: none;
+        }
+
+        .method-number {
+            font-size: 45px;
+            color: #651F30;
+            font-weight: normal;
+        }
+
+        .method-step h3 {
+            font-size: 27px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        .method-step p {
+            margin-bottom: 0 !important;
+        }
+
+        .exhibition-structure {
+            background: #EAE4D9;
+            padding: 90px 6%;
+        }
+
+        .exhibition-structure h2 {
+            text-align: center;
+            font-size: clamp(35px, 4vw, 55px);
+            font-weight: normal;
+            margin-bottom: 45px;
+        }
+
+        .structure-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1300px;
+            margin: auto;
+        }
+
+        .structure-card {
+            border: 1px solid #B4A48B;
+            background: #F4F0E7;
+            padding: 30px 25px;
+            transition: background 0.3s;
+        }
+
+        .structure-card:hover {
+            background: #FFFFFF;
+        }
+
+        .structure-card h3 {
+            font-size: 27px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .structure-card p:not(.chapter) {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #514B45;
+            margin-bottom: 20px;
+        }
+
+        .structure-card a {
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #651F30;
+            text-transform: uppercase;
+        }
+
+        .structure-card a:hover {
+            text-decoration: underline;
+        }
+
+        .distribution-section {
+            background: #171717;
+            color: #F4F0E7;
+            padding: 90px 6%;
+        }
+
+        .distribution-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .distribution-content .chapter {
+            color: #B4A48B;
+        }
+
+        .distribution-content h2 {
+            font-size: clamp(35px, 4vw, 55px);
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .distribution-content p:not(.chapter) {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #E5D8CC;
+            margin-bottom: 25px;
+        }
+
+        .distribution-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .distribution-card {
+            border: 1px solid #B4A48B;
+            padding: 30px;
+        }
+
+        .distribution-card h3 {
+            font-size: 26px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .distribution-card p {
+            font-size: 16px !important;
+            margin-bottom: 0 !important;
+        }
+
+        .academic-references {
+            max-width: 1100px;
+            margin: auto;
+            padding: 90px 6%;
+        }
+
+        .academic-references h2 {
+            font-size: clamp(35px, 4vw, 55px);
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .reference-intro {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #514B45;
+            margin-bottom: 40px;
+        }
+
+        .reference-entry {
+            padding: 25px 20px;
+            border-bottom: 1px solid #B4A48B;
+            scroll-margin-top: 120px;
+            transition: background 0.3s;
+        }
+
+        .reference-entry:target {
+            background: #EAE4D9;
+            border-left: 3px solid #651F30;
+        }
+
+        .reference-entry p {
+            font-size: 16px;
+            line-height: 1.9;
+            overflow-wrap: anywhere;
+            padding-left: 25px;
+            text-indent: -25px;
+        }
+
+        .reference-entry a {
+            color: #651F30;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .reference-chapters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .reference-chapters a {
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .visual-credits {
+            background: #EAE4D9;
+            padding: 80px 6%;
+        }
+
+        .credits-content {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .credits-content h2 {
+            font-size: clamp(35px, 4vw, 50px);
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .credits-content > p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #514B45;
+            margin-bottom: 35px;
+        }
+
+        .credit-row {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 30px;
+            align-items: center;
+            padding: 25px 0;
+            border-bottom: 1px solid #B4A48B;
+        }
+
+        .credit-row img {
+            width: 120px;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .credit-row h3 {
+            font-size: 23px;
+            font-weight: normal;
+            margin-bottom: 12px;
+        }
+
+        .credit-row p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #514B45;
+        }
+
+        .production-note {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 6%;
+        }
+
+        .production-note h2 {
+            font-size: 32px;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .production-note p:not(.chapter) {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #514B45;
+            margin-bottom: 20px;
+        }
+
+        .about-closing {
+            background: #651F30;
+            color: #F4F0E7;
+            padding: 100px 30px;
+            text-align: center;
+        }
+
+        .about-closing h2 {
+            font-size: clamp(35px, 5vw, 65px);
+            font-weight: normal;
+            line-height: 1.3;
+            margin-bottom: 30px;
+        }
+
+        .return-button {
+            display: inline-block;
+            padding: 18px 35px;
+            border: 1px solid #F4F0E7;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .return-button:hover {
+            background: #F4F0E7;
+            color: #651F30;
+        }
+
+        nav a.current {
+            color: #B4A48B;
+        }
+
+        @media (max-width: 1000px) {
+            .structure-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-hero {
+                padding: 90px 25px;
+            }
+
+            .theory-grid,
+            .distribution-grid,
+            .structure-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .content-section,
+            .academic-references,
+            .production-note {
+                padding: 60px 25px;
+            }
+
+            .research-question,
+            .about-closing {
+                padding: 70px 25px;
+            }
+
+            .method-step {
+                grid-template-columns: 45px 1fr;
+                gap: 15px;
+            }
+
+            .method-number {
+                font-size: 30px;
+            }
+
+            .credit-row {
+                grid-template-columns: 85px 1fr;
+                gap: 20px;
+            }
+
+            .credit-row img {
+                width: 85px;
+                height: 110px;
+            }
+
+            .reference-entry {
+                padding: 25px 10px;
+            }
+
+            .theory-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <nav>
+
+            <a href="index.html" class="logo">
+                THE ILLUSION OF LUXURY
+            </a>
+
+            <ul>
+                <li><a href="desire.html">Desire</a></li>
+
+                <li><a href="status.html">Status</a></li>
+
+                <li><a href="exclusion.html">Exclusion</a></li>
+
+                <li><a href="reality.html">Reality</a></li>
+
+                <li>
+                    <a href="about.html"
+                       class="current"
+                       aria-current="page">About</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ABOUT HERO -->
+
+        <section class="about-hero">
+
+            <p class="subtitle">
+                THE RESEARCH BEHIND THE EXHIBITION
+            </p>
+
+            <h1>Beyond<br>the Aesthetic</h1>
+
+            <div class="decorative-line"></div>
+
+            <p class="about-hero-description">
+                An exploration of luxury fashion, consumer
+                identity and social inequality through
+                research-informed digital art.
+            </p>
+
+        </section>
+
+
+        <!-- INTERNAL PAGE NAVIGATION -->
+
+        <div class="about-navigation">
+
+            <a href="#artist-statement">Artist Statement</a>
+
+            <a href="#research-question">Research Question</a>
+
+            <a href="#theory">Theory</a>
+
+            <a href="#methodology">Methodology</a>
+
+            <a href="#social-relevance">Social Relevance</a>
+
+            <a href="#distribution">Distribution</a>
+
+            <a href="#references">References</a>
+
+            <a href="#visual-credits">Visual Credits</a>
+
+        </div>
+
+
+        <!-- ARTIST STATEMENT -->
+
+        <section class="content-section"
+                 id="artist-statement">
+
+            <p class="chapter">
+                01 — ARTIST STATEMENT
+            </p>
+
+            <h2>Questioning the World of Luxury</h2>
+
+            <p>
+                The Illusion of Luxury is an interactive digital
+                exhibition that examines how luxury fashion
+                imagery connects material consumption with
+                desire, identity, social status and belonging.
+                The project approaches luxury not simply as
+                a category of expensive products, but as a
+                cultural system through which social meanings
+                can be constructed and communicated.
+            </p>
+
+            <p>
+                The exhibition deliberately adopts the visual
+                language associated with luxury fashion:
+                elegant typography, carefully composed imagery,
+                restrained colors and editorial layouts.
+                These aesthetic choices initially invite viewers
+                into a familiar aspirational environment.
+                However, as they move through the exhibition,
+                the imagery is interrupted by critical questions,
+                academic interpretations and interactive
+                artistic interventions.
+            </p>
+
+            <p>
+                The central intention is not to reject luxury
+                fashion or deny the significance of creativity,
+                design and craftsmanship. Instead, the project
+                questions the association between material
+                ownership and personal worth, encouraging
+                audiences to reconsider the social meanings
+                behind the objects they desire.
+            </p>
+
+            <p class="artist-signature">
+                Ipek Baloglu — The Illusion of Luxury
+            </p>
+
+        </section>
+
+
+        <!-- RESEARCH QUESTION -->
+
+        <section class="research-question"
+                 id="research-question">
+
+            <p class="subtitle">
+                02 — THE CENTRAL RESEARCH QUESTION
+            </p>
+
+            <h2>
+                How does luxury fashion advertising construct
+                consumer desire and identity while reinforcing
+                social hierarchies, and how can digital art
+                critically challenge these representations?
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p class="question-description">
+                This question connects consumer culture,
+                visual representation and social inequality
+                with the possibilities of artistic intervention.
+            </p>
+
+        </section>
+
+
+        <!-- THEORETICAL FRAMEWORK -->
+
+        <section class="content-section"
+                 id="theory">
+
+            <p class="chapter">
+                03 — THEORETICAL FRAMEWORK
+            </p>
+
+            <h2>Understanding the Illusion</h2>
+
+            <p>
+                The exhibition draws on interdisciplinary
+                scholarship in consumer psychology,
+                sociology and marketing. These perspectives
+                provide complementary ways of understanding
+                how luxury objects acquire meanings that
+                extend beyond their material characteristics.
+            </p>
+
+
+            <div class="theory-grid">
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        DESIRE AND IDENTITY
+                    </p>
+
+                    <h3>The Extended Self</h3>
+
+                    <p>
+                        Belk's concept of the extended self
+                        provides a framework for understanding
+                        possessions as contributors to identity.
+                        This perspective informs the exhibition's
+                        exploration of the imagined self and
+                        the relationship between ownership
+                        and self-expression.
+                    </p>
+
+                    <a href="#ref-belk">Belk (1988)</a>
+
+                </div>
+
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        CONSUMER PSYCHOLOGY
+                    </p>
+
+                    <h3>The Psychology of Luxury</h3>
+
+                    <p>
+                        Luxury consumption involves tensions
+                        between personal motivations and
+                        external social influences. This
+                        perspective helps explain why desire
+                        can involve both individual enjoyment
+                        and expectations of social recognition.
+                    </p>
+
+                    <a href="#ref-dubois">
+                        Dubois et al. (2021)
+                    </a>
+
+                </div>
+
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        STATUS AND RECOGNITION
+                    </p>
+
+                    <h3>Brand Prominence</h3>
+
+                    <p>
+                        Luxury goods can communicate status
+                        through different degrees of brand
+                        visibility. This research informs
+                        the exhibition's comparison between
+                        loud and quiet luxury and the role
+                        of audiences in interpreting status.
+                    </p>
+
+                    <a href="#ref-han">Han et al. (2010)</a>
+
+                </div>
+
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        SYMBOLIC COMMUNICATION
+                    </p>
+
+                    <h3>Subtle Signals</h3>
+
+                    <p>
+                        Understated design details can function
+                        as meaningful signals among audiences
+                        with specialized cultural knowledge.
+                        This perspective highlights how
+                        recognition can create symbolic
+                        boundaries between social groups.
+                    </p>
+
+                    <a href="#ref-berger">
+                        Berger and Ward (2010)
+                    </a>
+
+                </div>
+
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        CLASS AND ACCESS
+                    </p>
+
+                    <h3>Social Distinction</h3>
+
+                    <p>
+                        Bourdieu connects aesthetic preferences
+                        to social conditions and class relations.
+                        His theoretical framework informs the
+                        exhibition's examination of taste as
+                        a potential mechanism of social
+                        distinction.
+                    </p>
+
+                    <a href="#ref-bourdieu">
+                        Bourdieu (1984)
+                    </a>
+
+                </div>
+
+
+                <div class="theory-card">
+
+                    <p class="chapter">
+                        EXCLUSION AND PRIVILEGE
+                    </p>
+
+                    <h3>Managing Status</h3>
+
+                    <p>
+                        Luxury retail environments can influence
+                        how consumers understand and perform
+                        their social positions. This research
+                        informs the exhibition's interpretation
+                        of the boutique as a symbolic space
+                        of privilege and belonging.
+                    </p>
+
+                    <a href="#ref-dion">
+                        Dion and Borraz (2017)
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESEARCH METHODOLOGY -->
+
+        <section class="content-section"
+                 id="methodology">
+
+            <p class="chapter">
+                04 — RESEARCH METHODOLOGY
+            </p>
+
+            <h2>From Research to Artistic Practice</h2>
+
+            <p>
+                The methodological framework combines
+                academic research, qualitative visual
+                interpretation and research-informed
+                creative experimentation. Its purpose is
+                to connect theoretical ideas with specific
+                artistic and interactive design decisions.
+            </p>
+
+
+            <div class="method-step">
+
+                <div class="method-number">01</div>
+
+                <div>
+
+                    <h3>Academic Research</h3>
+
+                    <p>
+                        The theoretical foundation draws on
+                        selected academic literature concerning
+                        luxury consumption, identity, status
+                        signaling and social class. These
+                        concepts provide the analytical
+                        categories that organize the exhibition.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-step">
+
+                <div class="method-number">02</div>
+
+                <div>
+
+                    <h3>Visual Material Selection</h3>
+
+                    <p>
+                        The exhibition brings together
+                        fashion-related imagery representing
+                        aspirational lifestyles, luxury objects,
+                        retail environments and self-reflection.
+                        Each image serves a thematic purpose
+                        within the progression from desire
+                        to critical awareness.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-step">
+
+                <div class="method-number">03</div>
+
+                <div>
+
+                    <h3>Qualitative Visual Analysis</h3>
+
+                    <p>
+                        The selected imagery is interpreted
+                        through its composition, color,
+                        material qualities, spatial arrangements
+                        and symbolic associations. A semiotic
+                        approach connects these visual elements
+                        to broader cultural meanings of wealth,
+                        identity, distinction and belonging.
+                        The interpretations are presented as
+                        critical readings rather than verified
+                        claims about the intentions of the
+                        original image creators.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-step">
+
+                <div class="method-number">04</div>
+
+                <div>
+
+                    <h3>Creative Translation</h3>
+
+                    <p>
+                        The theoretical concepts are translated
+                        into editorial compositions, contrasting
+                        visual environments, reflective questions
+                        and interactive typographic interventions.
+                        The website initially reproduces the
+                        aesthetic appeal of luxury communication
+                        before interrupting it with critical
+                        interpretations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-step">
+
+                <div class="method-number">05</div>
+
+                <div>
+
+                    <h3>Audience Reflection</h3>
+
+                    <p>
+                        Interactive elements invite visitors
+                        to consider their own relationships
+                        with consumption and social recognition.
+                        These interactions function as artistic
+                        prompts rather than formal research
+                        surveys. The exhibition does not
+                        collect or store visitors' responses.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXHIBITION STRUCTURE -->
+
+        <section class="exhibition-structure">
+
+            <p class="subtitle" style="text-align: center;">
+                THE CREATIVE JOURNEY
+            </p>
+
+            <h2>Four Chapters. One Illusion.</h2>
+
+
+            <div class="structure-grid">
+
+                <div class="structure-card">
+
+                    <p class="chapter">CHAPTER 01</p>
+
+                    <h3>The Desire</h3>
+
+                    <p>
+                        Examines the construction of aspiration
+                        and the imagined identities associated
+                        with luxury consumption.
+                    </p>
+
+                    <a href="desire.html">
+                        Explore Chapter →
+                    </a>
+
+                </div>
+
+
+                <div class="structure-card">
+
+                    <p class="chapter">CHAPTER 02</p>
+
+                    <h3>The Status</h3>
+
+                    <p>
+                        Investigates the symbolic meanings
+                        of luxury objects and their role
+                        in communicating social distinction.
+                    </p>
+
+                    <a href="status.html">
+                        Explore Chapter →
+                    </a>
+
+                </div>
+
+
+                <div class="structure-card">
+
+                    <p class="chapter">CHAPTER 03</p>
+
+                    <h3>The Exclusion</h3>
+
+                    <p>
+                        Questions the relationship between
+                        exclusivity, economic privilege
+                        and social belonging.
+                    </p>
+
+                    <a href="exclusion.html">
+                        Explore Chapter →
+                    </a>
+
+                </div>
+
+
+                <div class="structure-card">
+
+                    <p class="chapter">CHAPTER 04</p>
+
+                    <h3>The Reality</h3>
+
+                    <p>
+                        Reconsiders personal identity and
+                        human worth beyond the commercial
+                        meanings attached to possessions.
+                    </p>
+
+                    <a href="reality.html">
+                        Explore Chapter →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOCIAL RELEVANCE -->
+
+        <section class="content-section"
+                 id="social-relevance">
+
+            <p class="chapter">
+                05 — SOCIAL RELEVANCE
+            </p>
+
+            <h2>Why Does This Matter?</h2>
+
+            <p>
+                Luxury fashion imagery circulates through
+                advertising, digital media and everyday
+                consumer culture. Its representations can
+                associate particular lifestyles and material
+                possessions with success, desirability
+                and social recognition.
+            </p>
+
+            <p>
+                These associations become socially significant
+                when economic privilege is interpreted as
+                evidence of personal superiority. The
+                exhibition examines how distinctions in
+                consumption can contribute to symbolic
+                boundaries between individuals and groups,
+                drawing attention to the unequal resources
+                available to participate in luxury culture.
+            </p>
+
+            <p>
+                By transforming aspirational imagery into
+                a space for critical reflection, the project
+                encourages visual and consumer literacy.
+                It invites audiences to distinguish between
+                appreciating fashion as a creative practice
+                and accepting consumption as a measure
+                of identity or social worth.
+            </p>
+
+        </section>
+
+
+        <!-- DISTRIBUTION STRATEGY -->
+
+        <section class="distribution-section"
+                 id="distribution">
+
+            <div class="distribution-content">
+
+                <p class="chapter">
+                    06 — DISTRIBUTION AND CIRCULATION
+                </p>
+
+                <h2>Taking the Exhibition Beyond the Screen</h2>
+
+                <p>
+                    The proposed distribution strategy positions
+                    The Illusion of Luxury as a freely accessible
+                    online exhibition. Its intended audience
+                    includes young adults, fashion consumers,
+                    students and social media users who regularly
+                    encounter aspirational lifestyle imagery.
+                </p>
+
+
+                <div class="distribution-grid">
+
+                    <div class="distribution-card">
+
+                        <p class="chapter">
+                            PRIMARY PLATFORM
+                        </p>
+
+                        <h3>Digital Exhibition</h3>
+
+                        <p>
+                            The website is intended to serve
+                            as the central exhibition space,
+                            allowing audiences to explore
+                            its chapters independently
+                            and engage with interactive
+                            artistic elements.
+                        </p>
+
+                    </div>
+
+
+                    <div class="distribution-card">
+
+                        <p class="chapter">
+                            SOCIAL CIRCULATION
+                        </p>
+
+                        <h3>Instagram</h3>
+
+                        <p>
+                            Proposed editorial-style posts,
+                            typographic statements and short
+                            visual teasers would introduce
+                            the exhibition's central questions
+                            and direct audiences toward
+                            the website.
+                        </p>
+
+                    </div>
+
+
+                    <div class="distribution-card">
+
+                        <p class="chapter">
+                            EDUCATIONAL CONTEXT
+                        </p>
+
+                        <h3>Academic Communities</h3>
+
+                        <p>
+                            The exhibition could circulate
+                            among students and educators
+                            interested in media studies,
+                            visual culture, consumer behavior
+                            and social inequality.
+                        </p>
+
+                    </div>
+
+
+                    <div class="distribution-card">
+
+                        <p class="chapter">
+                            ACCESSIBILITY
+                        </p>
+
+                        <h3>Open Participation</h3>
+
+                        <p>
+                            Free access, responsive layouts,
+                            alternative image descriptions
+                            and keyboard-accessible interactions
+                            are intended to reduce barriers
+                            to participation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <p style="margin-top: 40px;">
+
+                    This distribution strategy also acknowledges
+                    a contradiction: the exhibition would use
+                    social media platforms that participate in
+                    the circulation of aspirational consumer
+                    imagery. Rather than avoiding this tension,
+                    the project proposes using these environments
+                    as potential spaces for critical intervention.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CRITICAL REFLECTION AND LIMITATIONS -->
+
+        <section class="content-section"
+                 id="limitations">
+
+            <p class="chapter">
+                07 — CRITICAL REFLECTION AND LIMITATIONS
+            </p>
+
+            <h2>Recognizing the Limits of the Exhibition</h2>
+
+            <p>
+                The exhibition presents a selective interpretation
+                of luxury fashion culture rather than a comprehensive
+                study of the entire luxury industry. Its visual
+                examples cannot represent every cultural context,
+                consumer experience or motivation for purchasing
+                luxury products.
+            </p>
+
+            <p>
+                The project also acknowledges that reproducing
+                the aesthetic appeal of luxury may unintentionally
+                reinforce the same aspirations it seeks to question.
+                This tension is central to the artistic approach:
+                the exhibition uses attraction as an entry point
+                for critical reflection, while recognizing that
+                audiences may interpret its imagery differently.
+            </p>
+
+            <p>
+                The interactive questions do not constitute
+                empirical evidence of changes in audience attitudes.
+                Without formal audience research, the exhibition
+                cannot establish whether visitors reconsider
+                their consumption practices after engaging with it.
+                Its contribution lies in creating opportunities
+                for reflection rather than demonstrating
+                measurable behavioral change.
+            </p>
+
+        </section>
+
+
+        <!-- ACADEMIC REFERENCES -->
+
+        <section class="academic-references"
+                 id="references">
+
+            <p class="chapter">
+                08 — RESEARCH SOURCES
+            </p>
+
+            <h2>Academic References</h2>
+
+            <p class="reference-intro">
+                The following academic works provide the
+                theoretical foundation for the exhibition.
+                References are organized alphabetically
+                using APA 7th edition formatting.
+            </p>
+
+
+            <!-- BELK -->
+
+            <div class="reference-entry"
+                 id="ref-belk">
+
+                <p>
+                    Belk, R. W. (1988). Possessions and
+                    the extended self.
+                    <em>Journal of Consumer Research, 15</em>(2),
+                    139–168.
+
+                    <a href="https://doi.org/10.1086/209154"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        https://doi.org/10.1086/209154
+
+                    </a>
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="desire.html">Chapter 01 — Desire</a>
+
+                    <a href="reality.html">Chapter 04 — Reality</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- BERGER AND WARD -->
+
+            <div class="reference-entry"
+                 id="ref-berger">
+
+                <p>
+                    Berger, J., &amp; Ward, M. (2010).
+                    Subtle signals of inconspicuous consumption.
+                    <em>Journal of Consumer Research, 37</em>(4),
+                    555–569.
+
+                    <a href="https://doi.org/10.1086/655445"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        https://doi.org/10.1086/655445
+
+                    </a>
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="status.html">Chapter 02 — Status</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOURDIEU -->
+
+            <div class="reference-entry"
+                 id="ref-bourdieu">
+
+                <p>
+                    Bourdieu, P. (1984).
+                    <em>Distinction: A social critique of the
+                    judgement of taste</em>
+                    (R. Nice, Trans.).
+                    Harvard University Press.
+                    (Original work published 1979)
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="exclusion.html">
+                        Chapter 03 — Exclusion
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DION AND BORRAZ -->
+
+            <div class="reference-entry"
+                 id="ref-dion">
+
+                <p>
+                    Dion, D., &amp; Borraz, S. (2017).
+                    Managing status: How luxury brands
+                    shape class subjectivities in the
+                    service encounter.
+                    <em>Journal of Marketing, 81</em>(5),
+                    67–85.
+
+                    <a href="https://doi.org/10.1509/jm.15.0291"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        https://doi.org/10.1509/jm.15.0291
+
+                    </a>
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="exclusion.html">
+                        Chapter 03 — Exclusion
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DUBOIS -->
+
+            <div class="reference-entry"
+                 id="ref-dubois">
+
+                <p>
+                    Dubois, D., Jung, S., &amp; Ordabayeva, N.
+                    (2021). The psychology of luxury consumption.
+                    <em>Current Opinion in Psychology, 39</em>,
+                    82–87.
+
+                    <a href="https://doi.org/10.1016/j.copsyc.2020.07.011"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        https://doi.org/10.1016/j.copsyc.2020.07.011
+
+                    </a>
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="desire.html">Chapter 01 — Desire</a>
+
+                    <a href="reality.html">Chapter 04 — Reality</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HAN -->
+
+            <div class="reference-entry"
+                 id="ref-han">
+
+                <p>
+                    Han, Y. J., Nunes, J. C., &amp; Drèze, X.
+                    (2010). Signaling status with luxury goods:
+                    The role of brand prominence.
+                    <em>Journal of Marketing, 74</em>(4),
+                    15–30.
+
+                    <a href="https://doi.org/10.1509/jmkg.74.4.015"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        https://doi.org/10.1509/jmkg.74.4.015
+
+                    </a>
+                </p>
+
+                <div class="reference-chapters">
+
+                    <a href="status.html">Chapter 02 — Status</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VISUAL CREDITS -->
+
+        <section class="visual-credits"
+                 id="visual-credits">
+
+            <div class="credits-content">
+
+                <p class="chapter">
+                    09 — VISUAL MATERIAL
+                </p>
+
+                <h2>Visual Credits</h2>
+
+                <p>
+                    The following images are incorporated into
+                    the exhibition as materials for critical
+                    visual interpretation. Full creator,
+                    publication and source information will
+                    be confirmed before final publication.
+                </p>
+
+
+                <div class="credit-row">
+
+                    <img src="images/hero.jpeg"
+                         alt="Exhibition cover image">
+
+                    <div>
+
+                        <h3>Exhibition Cover</h3>
+
+                        <p>
+                            Fashion-related imagery used
+                            to introduce the exhibition's
+                            aspirational visual language.
+                        </p>
+
+                        <p>Source: To be confirmed.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="credit-row">
+
+                    <img src="images/desire.jpeg"
+                         alt="Image used in The Desire">
+
+                    <div>
+
+                        <h3>Chapter 01 — The Desire</h3>
+
+                        <p>
+                            Fashion imagery interpreted
+                            in relation to aspiration
+                            and imagined identity.
+                        </p>
+
+                        <p>Source: To be confirmed.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="credit-row">
+
+                    <img src="images/status.jpeg"
+                         alt="Image used in The Status"
+                         style="object-fit: contain;">
+
+                    <div>
+
+                        <h3>Chapter 02 — The Status</h3>
+
+                        <p>
+                            Luxury handbag imagery interpreted
+                            as a symbol of recognition
+                            and social distinction.
+                        </p>
+
+                        <p>Source: To be confirmed.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="credit-row">
+
+                    <img src="images/exclusion.jpeg"
+                         alt="Image used in The Exclusion">
+
+                    <div>
+
+                        <h3>Chapter 03 — The Exclusion</h3>
+
+                        <p>
+                            Luxury retail imagery interpreted
+                            in relation to privilege,
+                            accessibility and belonging.
+                        </p>
+
+                        <p>Source: To be confirmed.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="credit-row">
+
+                    <img src="images/reality.jpeg"
+                         alt="Image used in The Reality">
+
+                    <div>
+
+                        <h3>Chapter 04 — The Reality</h3>
+
+                        <p>
+                            Mirror imagery used as a metaphor
+                            for identity and self-reflection.
+                        </p>
+
+                        <p>Source: To be confirmed.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CREATIVE PRODUCTION AND TRANSPARENCY -->
+
+        <section class="production-note">
+
+            <p class="chapter">
+                10 — CREATIVE PRODUCTION
+            </p>
+
+            <h2>Artistic Process and Transparency</h2>
+
+            <p>
+                The exhibition incorporates digital typography,
+                editorial composition, critical visual
+                interpretation and interactive artistic
+                interventions. The Price of Belonging and
+                Beyond the Label are project-specific digital
+                compositions that reinterpret the language
+                of luxury culture.
+            </p>
+
+            <p>
+                Generative AI assistance was used in drafting
+                website code, written content and interactive
+                design elements. Academic interpretations,
+                image attribution and creative decisions
+                require independent review by the project
+                creator before final submission.
+            </p>
+
+        </section>
+
+
+        <!-- CLOSING -->
+
+        <section class="about-closing">
+
+            <p class="subtitle">
+                LOOK BEYOND THE ILLUSION
+            </p>
+
+            <h2>
+                Fashion can express identity.<br>
+                It does not have to define it.
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <a href="index.html" class="return-button">
+                Return to the Exhibition
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p class="footer-title">
+            THE ILLUSION OF LUXURY
+        </p>
+
+        <p>
+            An independent digital art exhibition
+            by Ipek Baloglu.
+        </p>
+
+        <a href="#artist-statement">Back to Top ↑</a>
+
+    </footer>
+
+</body>
+</html>
